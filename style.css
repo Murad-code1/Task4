@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    background-color: #191A1C;
+    color: white;
+    padding: 2px;
+}
+
+a {
+    color: #6375FF;
+    cursor: pointer;
+}
+
+.login {
+    padding: 0px 100px;
+}
+
+.image {
+    margin-top: 70px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.description h3 {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 120%;
+    margin-bottom: 16px;
+}
+
+.description p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    margin-bottom: 24px;
+}
+
+#register,
+#gmail {
+    gap: 10px;
+    width: 100%;
+    height: 50px;
+    padding: 16px;
+    margin: 20px 0px;
+    border-radius: 8px;
+    display: flex;
+    color: white;
+    cursor: pointer;
+    align-items: center;
+    align-self: stretch;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+#gmail {
+    background: var(--Main-Dark_200, #2D2E30);
+}
+
+#register {
+    background: var(--Main-Dark_200, #5367FE);
+}
+
+span {
+    color: rgba(255, 255, 255, 0.60);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background-color: transparent;
+    color: white;
+    margin: 10px 0px;
+}
+
+.form {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.orline {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.line {
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.15);
+    flex: 1;
+}
